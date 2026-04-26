@@ -1,0 +1,155 @@
+{
+  "n_tic": 38,
+  "n_mc_per_seed": 10000,
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    7,
+    13,
+    99,
+    2025
+  ],
+  "bootstrap_n": 1000,
+  "pgi_weights": {
+    "health_risk": 0.3,
+    "loss_prevention": 0.7
+  },
+  "overall_eta_mean": 0.5421538528930425,
+  "overall_dP_aegl2_mean": 0.33260894736842106,
+  "NONE_sensor_eta_mean": 0.7039252054168977,
+  "EC_sensor_eta_mean": 0.4753698599599135,
+  "T_uav_overall_median": 1.9988051203662736,
+  "T_fix_overall_median": 34.270181696737176,
+  "sanity_passed": true,
+  "effect_size": {
+    "cohens_d_NONE_vs_EC": 3.7444371259516167,
+    "cohens_d_ci95": [
+      3.0025768244730715,
+      5.158047922274956
+    ],
+    "interpretation": "NONE-sensor TICs vs EC-sensor TICs (\u03b7_mass, larger=better UAV advantage)"
+  },
+  "top10_pgi": [
+    {
+      "name": "Trichlorosilane",
+      "sensor": "NONE",
+      "vd": 4.68,
+      "pgi_mean": 0.6789876437918286,
+      "eta_mean": 0.703925205416898,
+      "dP_aegl2_mean": 0.6208,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Ethylenimine",
+      "sensor": "NONE",
+      "vd": 1.48,
+      "pgi_mean": 0.6506136437918285,
+      "eta_mean": 0.7039252054168978,
+      "dP_aegl2_mean": 0.52622,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Silicon Tetrafluoride",
+      "sensor": "NONE",
+      "vd": 3.57,
+      "pgi_mean": 0.6490896437918284,
+      "eta_mean": 0.7039252054168978,
+      "dP_aegl2_mean": 0.52114,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Dimethyl Sulfate",
+      "sensor": "NONE",
+      "vd": 4.35,
+      "pgi_mean": 0.6102876437918285,
+      "eta_mean": 0.7039252054168978,
+      "dP_aegl2_mean": 0.39180000000000004,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Phosgene",
+      "sensor": "NONE",
+      "vd": 3.43,
+      "pgi_mean": 0.6092016437918284,
+      "eta_mean": 0.7039252054168978,
+      "dP_aegl2_mean": 0.38818,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Sulfuryl Fluoride",
+      "sensor": "NONE",
+      "vd": 3.53,
+      "pgi_mean": 0.6072156437918285,
+      "eta_mean": 0.703925205416898,
+      "dP_aegl2_mean": 0.38156,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Diborane",
+      "sensor": "NONE",
+      "vd": 0.96,
+      "pgi_mean": 0.5799276437918286,
+      "eta_mean": 0.703925205416898,
+      "dP_aegl2_mean": 0.29059999999999997,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Chloropicrin",
+      "sensor": "NONE",
+      "vd": 5.69,
+      "pgi_mean": 0.5700276437918286,
+      "eta_mean": 0.7039252054168978,
+      "dP_aegl2_mean": 0.2576,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "TDI",
+      "sensor": "NONE",
+      "vd": 6.0,
+      "pgi_mean": 0.5361276437918285,
+      "eta_mean": 0.7039252054168978,
+      "dP_aegl2_mean": 0.1446,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    },
+    {
+      "name": "Arsine",
+      "sensor": "NONE",
+      "vd": 2.7,
+      "pgi_mean": 0.5304636437918285,
+      "eta_mean": 0.703925205416898,
+      "dP_aegl2_mean": 0.12572,
+      "T_fix_med_mean": 59.541782377351964,
+      "T_uav_med_mean": 1.9988051203662742
+    }
+  ],
+  "prcc_avg": {
+    "Q (leak rate)": -0.18062833748463553,
+    "d (distance)": 0.30528473796051236,
+    "u (wind speed)": 0.16376592573940071,
+    "T_UAV": -0.3163004961467918,
+    "T_fixed": 0.741294718809463
+  },
+  "prcc_sd": {
+    "Q (leak rate)": 0.1564903765662955,
+    "d (distance)": 0.13392840850406604,
+    "u (wind speed)": 0.11429119606505948,
+    "T_UAV": 0.045868434554532815,
+    "T_fixed": 0.016380930921335298
+  },
+  "prcc_sorted": {
+    "T_fixed": 0.741294718809463,
+    "T_UAV": -0.3163004961467918,
+    "d (distance)": 0.30528473796051236,
+    "Q (leak rate)": -0.18062833748463553,
+    "u (wind speed)": 0.16376592573940071
+  }
+}
